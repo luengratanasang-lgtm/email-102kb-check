@@ -1,0 +1,26 @@
+{
+    "name":  "email-102kb-check",
+    "version":  "1.0.0",
+    "description":  "Zero-dependency CLI to catch Gmail 102KB HTML email clipping, Outlook Flexbox/Grid traps, and missing dark-mode meta tags in CI.",
+    "type":  "module",
+    "bin":  {
+                "email-102kb-check":  "./bin/email-102kb-check.mjs"
+            },
+    "keywords":  [
+                     "html-email",
+                     "gmail-102kb",
+                     "email-clipping",
+                     "outlook-email",
+                     "dark-mode-email",
+                     "ci-linter"
+                 ],
+    "license":  "MIT",
+    "engines":  {
+                    "node":  "\u003e=20"
+                },
+    "homepage":  "https://mailforge-bjv.pages.dev/gmail-102kb-clipping-checker",
+    "repository":  {
+                       "type":  "git",
+                       "url":  "https://github.com/luengratanasang-lgtm/email-102kb-check.git"
+                   }
+}
